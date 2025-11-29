@@ -1,0 +1,71 @@
+{
+
+"peliculas": [
+
+{
+
+"id": 1,
+
+"titulo": "Avengers",
+
+"director": "Joss Whedon",
+
+"anio": 2012,
+
+"genero": "Acción / Superhéroes",
+
+"rating": 8
+
+},
+
+{
+
+"id": 2,
+
+"titulo": "Frankenstein",
+
+"director": "James Whale",
+
+"anio": 1931,
+
+"genero": "Terror / Clásico",
+
+"rating": 7
+
+},
+
+{
+
+"id": 3,
+
+"titulo": "The Matrix",
+
+"director": "Wachowski Sisters",
+
+"anio": 1999,
+
+"genero": "Ciencia ficción",
+
+"rating": 9
+
+},
+
+{
+
+"id": 4,
+
+"titulo": "Wall-E",
+
+"director": "Andrew Stanton",
+
+"anio": 2008,
+
+"genero": "Animación / Ciencia ficción",
+
+"rating": 9
+
+}
+
+]
+
+}
